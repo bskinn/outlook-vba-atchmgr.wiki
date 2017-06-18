@@ -1,1 +1,3 @@
-Welcome to the outlook-vba-atchmgr wiki!
+### Attachment Manager –  Outlook VBA Version
+
+*Manual installation version. More content here is pending.*
