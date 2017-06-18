@@ -14,4 +14,4 @@ The first installation step is importing the code modules for the Attachment Man
 *More pending...*
 
 
- < – | Up: [[Installation]] | Next: [[add page once created]] >
+ [ Prev: – | Up: [[Installation]] | Next: [[add page once created]] ]
