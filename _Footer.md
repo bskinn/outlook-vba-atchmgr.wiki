@@ -1,1 +1,1 @@
-[[Home|Wiki Home]] | [[Installation]] | [[Usage]]
+[[Home]] | [[Installation]] | [[Usage]]
