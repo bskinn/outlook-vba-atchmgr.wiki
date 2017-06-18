@@ -2,7 +2,9 @@ Outlook does not support standalone VBA add-ins like Excel does.  Accordingly, i
 
 Three steps are required:
 
- 1. Import code modules
- 2. Add library references
- 3. Create Ribbon buttons
+ 1. [Import code modules](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(1)-Install-Code-Modules)  
+
+ 2. Add library references  
+
+ 3. Create Ribbon buttons  
 
