@@ -24,4 +24,4 @@ Fully expanded, the VBA project tree should now look like this:
 ![All files imported](https://camo.githubusercontent.com/a0f7ee0d63238feb8cc9f609047783cdf47fc61e/687474703a2f2f692e696d6775722e636f6d2f384353356150332e706e67)
 
 
- [ Prev: – | Up: [[Installation]] | Next: [[add page once created]] ]
+ [ Prev: – | Up: [[Installation]] | Next: [Add Library References](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(2)-Add-Library-References) ]
