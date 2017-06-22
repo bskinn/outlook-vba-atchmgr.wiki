@@ -6,6 +6,6 @@ Three steps are required:
 
  2. [Add library references](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(2)-Add-Library-References)
 
- 3. Create Ribbon buttons  
+ 3. [Create Ribbon buttons  ](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(3)-Create-Ribbon-Buttons)
 
 All screenshots at the above installation pages were generated using MS Office 2013 on Windows 7 Professional.
