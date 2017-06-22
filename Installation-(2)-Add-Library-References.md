@@ -33,4 +33,4 @@ If an error is thrown like the one below, however, then one or more required lib
 
 [![Error from missing reference](http://i.imgur.com/W8DHr8fm.png)](http://i.imgur.com/W8DHr8f.png)
 
- [ **Prev:** [Import Code Modules](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(1)-Import-Code-Modules) | **Up:** [[Installation]] | **Next:** [[add page once created]] ]
+ [ **Prev:** [Import Code Modules](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(1)-Import-Code-Modules) | **Up:** [[Installation]] | **Next:** [Create Ribbon Buttons](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(3)-Create-Ribbon-Buttons) ]
