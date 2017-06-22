@@ -7,13 +7,13 @@ The first installation step is importing the code modules for the Attachment Man
  3. Load Outlook
 
  4. Press <kbd>Alt</kbd>+<kbd>F11</kbd> to open the VBA Editor  
-    *(click any image for larger version)*
+    *(click for larger version)*
 
 [![Outlook VBA editor main view](https://camo.githubusercontent.com/e896997cc57f0e75b1bf1043f7dae88b5096c668/687474703a2f2f692e696d6775722e636f6d2f4d4169704970766d2e706e67)](http://i.imgur.com/MAipIpv.png)
 
  5. Right-click somewhere on the tree view of the Outlook VBA project and select `Import File...`
 
-![Import File...](https://camo.githubusercontent.com/970ee392b3ba15c5d4302325a7f4f0d11f7c5f16/687474703a2f2f692e696d6775722e636f6d2f336838763449566d2e706e67)]
+![Import File...](https://camo.githubusercontent.com/970ee392b3ba15c5d4302325a7f4f0d11f7c5f16/687474703a2f2f692e696d6775722e636f6d2f336838763449566d2e706e67)
 
  6. Select `AtchHandling.bas`
 
