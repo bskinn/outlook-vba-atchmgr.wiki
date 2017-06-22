@@ -8,3 +8,4 @@ Three steps are required:
 
  3. Create Ribbon buttons  
 
+All screenshots at the above installation pages were generated using MS Office 2013 on Windows 7 Professional.
