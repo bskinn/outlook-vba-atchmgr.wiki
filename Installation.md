@@ -6,8 +6,8 @@ Four steps are required:
 
  2. [Add library references](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(2)-Add-Library-References)
 
- 3. [Create Ribbon buttons](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(3)-Create-Ribbon-Buttons)
+ 3. [Adjust macro security settings](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(3)-Macro-Security-Settings)
 
- 4. [Adjust macro security settings](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(4)-Macro-Security-Settings)
+ 4. [Create Ribbon buttons](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(4)-Create-Ribbon-Buttons)
 
 All screenshots at the above installation pages were generated using MS Office 2013 on Windows 7 Professional.
