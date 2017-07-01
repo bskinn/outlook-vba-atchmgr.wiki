@@ -16,4 +16,4 @@ Convenient use of the add-in requires creation of Ribbon buttons for file detach
 
 
 
- [ **Prev:** [Add Library References](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(2)-Add-Library-References) | **Up:** [[Installation]] | **Next:** [Macro Security Settings](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(4)-Macro-Security-Settings) ]
+ [ **Prev:** [Macro Security Settings](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(3)-Macro-Security-Settings) | **Up:** [[Installation]] | **Next:** – ]
