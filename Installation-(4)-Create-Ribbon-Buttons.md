@@ -1,6 +1,6 @@
 Convenient use of the add-in requires creation of Ribbon buttons for file detachment/reattachment.
 
- 1. Open any mail item
+ 1. Open a new mail item
 
  2. Select `More Commands...` in the `Customize Quick Access Toolbar` drop-down  
    *(click any image for a larger version, if available)*
