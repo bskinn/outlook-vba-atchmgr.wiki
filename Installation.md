@@ -10,4 +10,4 @@ Four steps are required:
 
  4. [Create Ribbon buttons](https://github.com/bskinn/outlook-vba-atchmgr/wiki/Installation-(4)-Create-Ribbon-Buttons)
 
-All screenshots at the above installation pages were generated using MS Office 2013 on Windows 7 Professional.
+All screenshots at the above installation pages were generated using Microsoft Office 2013 on Windows 7 Professional. Different Windows and/or Office versions may appear differently or have differently named menus, dialog boxes, tabs, labels, etc.
