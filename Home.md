@@ -5,3 +5,7 @@
 *First, install things: [[Installation]]*
 
 *Then, use the addin: [[Usage]]*
+
+
+*Attachment Manager is third-party software, and is neither affiliated with, nor authorized,
+sponsored, or approved by, Microsoft Corporation.*
