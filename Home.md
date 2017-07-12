@@ -8,4 +8,4 @@ Unfortunately, Outlook doesn't support VBA add-ins in the way Excel does, so [[i
 
 
 *Attachment Manager is third-party software, and is neither affiliated with, nor authorized,
-sponsored, or approved by, Microsoft Corporation.*
+sponsored, or approved by, Microsoft Corporation. Attachment Manager is distributed free of charge, and is licensed under the [MIT License](https://github.com/bskinn/outlook-vba-atchmgr/blob/master/LICENSE.txt).*
