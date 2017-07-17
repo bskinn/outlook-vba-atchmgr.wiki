@@ -6,7 +6,12 @@ Enter Attachment Manager, which quickly detaches files to disk and automatically
 
 Unfortunately, Outlook doesn't support VBA add-ins in the way Excel does, so [[installation must be performed manually|Installation]]. Once installed, the steps for detaching and re-attaching files are described [[here|Usage]].
 
-I've been using Attachment Manager daily for over four years (Windows 7, Outlook 2010) and it's worked flawlessly the entire time.  As far as I can tell, it works well on Windows 7/Outlook 2013 also, but I haven't tested it as extensively. If you run into any problems with other versions of Windows or Outlook, please [open a new issue](https://github.com/bskinn/outlook-vba-atchmgr/issues/new) to let me know.
+I've been using Attachment Manager daily for over four years (Windows 7, Outlook 2010) and it's worked flawlessly the entire time.  As far as I can tell, it works well on Windows 7/Outlook 2013 also, but I haven't tested it as extensively. It *may* work on Windows 7/Outlook 2007, or on Windows 8 or 10, but VBA can be quirky across versions.  If you run into any problems with other versions of Windows or Outlook, please [open a new issue](https://github.com/bskinn/outlook-vba-atchmgr/issues/new) to let me know.  (To be clear: testing both the detachment and reattachment functions on non-critical files is ***highly recommended*** before regular use on un-confirmed Windows/Outlook versions.) If you use it with a previously untested combination of Windows and Outlook and it works great, please let me know about that too so that I can update the list here.
+
+**Known-Good Versions**
+
+ * Windows 7 / Outlook 2010
+ * Windows 7 / Outlook 2013
 
 *Attachment Manager is third-party software, and is neither affiliated with, nor authorized,
 sponsored, or approved by, Microsoft Corporation. Attachment Manager is distributed free of charge, and is licensed under the [MIT License](https://github.com/bskinn/outlook-vba-atchmgr/blob/master/LICENSE.txt).*
