@@ -1,4 +1,4 @@
-### Attachment Manager –  Outlook VBA Add-In
+### Attachment Manager –  Outlook VBA Tool
 
 Dealing with attachments in Outlook can be a pain.  If you keep files attached to the messages you received them in, it bloats your mailbox file and either causes Outlook to crash or your computer to slow down.  If you save them to disk and delete them from the messages, it's a major hassle to either remember where you saved that one file nine months ago, or to edit the body of the message with information on where you saved it every single time.
 
