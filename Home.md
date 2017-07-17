@@ -6,6 +6,7 @@ Enter Attachment Manager, which quickly detaches files to disk and automatically
 
 Unfortunately, Outlook doesn't support VBA add-ins in the way Excel does, so [[installation must be performed manually|Installation]]. Once installed, the steps for detaching and re-attaching files are described [[here|Usage]].
 
+I've been using Attachment Manager daily for over four years (Windows 7, Outlook 2010) and it's worked flawlessly the entire time.  As far as I can tell, it works well on Windows 7/Outlook 2013 also, but I haven't tested it as extensively. If you run into any problems with other versions of Windows or Outlook, please [open a new issue](https://github.com/bskinn/outlook-vba-atchmgr/issues/new) to let me know.
 
 *Attachment Manager is third-party software, and is neither affiliated with, nor authorized,
 sponsored, or approved by, Microsoft Corporation. Attachment Manager is distributed free of charge, and is licensed under the [MIT License](https://github.com/bskinn/outlook-vba-atchmgr/blob/master/LICENSE.txt).*
