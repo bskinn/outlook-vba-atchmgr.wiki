@@ -1,4 +1,5 @@
  1. Open an existing message or create a new draft message that contains file links  
+&nbsp;  
    a. Here, I will create a new draft email from the demonstration message used in the [[file detachment instructions|Usage – Detaching Files]])  
 *(Click on any image for a larger version, if available)*  
 &nbsp;  
