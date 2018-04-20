@@ -11,6 +11,7 @@ I've been using Attachment Manager in its current form daily for over four years
 **Known-Good Versions**
 
  * Windows 7 / Outlook 2010
+ * Windows 10 / Outlook 2010
  * Windows 7 / Outlook 2013
 
 *Attachment Manager is third-party software, and is neither affiliated with, nor authorized,
