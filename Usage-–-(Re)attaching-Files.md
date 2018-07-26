@@ -27,7 +27,6 @@
 &nbsp;  
 [![File is to be deleted](http://i.imgur.com/oqvb057m.png)](http://i.imgur.com/oqvb057.png)  
 &nbsp;  
-***NOTE**: A [bug](https://github.com/bskinn/outlook-vba-atchmgr/issues/5) in the current version will cause a crash if a blank area of the list is right-clicked*
 
  5. Click `Reattach Files` to pull the selected files into the message as attachments  
 &nbsp;  
