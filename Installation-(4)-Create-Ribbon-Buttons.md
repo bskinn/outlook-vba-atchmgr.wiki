@@ -28,7 +28,7 @@ Convenient use of the add-in requires creation of Ribbon buttons for file detach
 
 [![Rename the macro](http://i.imgur.com/jPYiuXGm.png)](http://i.imgur.com/jPYiuXG.png)
 
- 8. Open any existing mail message and repeat steps 2 through 7 (the custom group will be added to the `Message` tab this time, instead of the `New Mail Message` tab)
+ 8. Open any existing non-draft mail message and repeat steps 2 through 7 (the custom group will be added to the `Message` tab this time, instead of the `New Mail Message` tab)
 
 [![Add to 'Message' tab this time](http://i.imgur.com/ckODLHMm.png)](http://i.imgur.com/ckODLHM.png)
 
